@@ -3,6 +3,7 @@
 ## Jasmine
 All components and services should have a file that ends in ".spec.ts" (Ex. "app.component.spec.ts"), this is the test file for it
 ## Karma
+TO-DO
 
 ### Tips from the garbage bin
 The following are things that you might need to look out for:
