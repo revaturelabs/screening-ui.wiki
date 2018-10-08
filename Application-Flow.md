@@ -3,18 +3,19 @@ Here we describe the flow the user experience currently has and discuss what els
 
 **Candidate Screening**:
 1. Screener is presented with a list of upcoming scheduled screenings. Clicking on a candidate will cause a modal to appear, prompting the screener to begin the interview. The functionality for this page is defined in **candidate-screening-list** in **components**.
+![](https://github.com/revaturelabs/screening-ui/blob/1807-images/LandingPage.PNG)
 
 2. The screener is taken to the introduction page where the candidate being screened gives an introductory statement to the screener. This page has three main features as a minimum viable product. First, some information about the candidate is displayed to the screener. Second, there is a text box in which the screener can record the candidates intro statement. Lastly, the screener is able to report a soft-skills violation by clicking the 'Report Violation' button; **note** the report violation option should be available to screener throughout the rest of the interview process. The functionality for this page is split between two components. The introduction page itself is defined in **introduction** within **components**. Additionally the feature that allows for reporting of a soft-skills violation is defined in **violation-flag** in components, reference in the introductions html template as **app-violation-flag**.
-
+![](https://github.com/revaturelabs/screening-ui/blob/1807-images/IntroPage.PNG)
 3. Clicking the 'Begin Questions' button takes the screener to the questionnaire page. They are presented with an array of tabs each showing the various categories (aka buckets) relevant to that candidates skill track. Clicking a tab should populate the question bank below with the questions relevant to that particular category. Clicking a particular question in the bank exposes a modal that provides sample answers, as well as allows the screener to score the candidates answer to that question. **Note:** currently the modal appears but does not inject the functionality for scoring a question. The functionality for this page is defined in **questions-table** within **components**, with the modals desired functionality being defined in **answer** within **components** (the modals functionality should be good to go, currently the modal itself is not being injected with the 'AnswerComponent'. Once again, the report violation feature is available, and is implemented in the same manner as the introduction page. 
-
+![](https://github.com/revaturelabs/screening-ui/blob/1807-images/QuestionsPage.PNG)
 4. Continuing through the screening brings us to a soft skills evaluation page. Here the screener is able to provide some feedback regarding the candidates soft skills and interpersonal interactions. They can specify a general 'pass/fail' as they see fit, while reviewing the candidates current violations (populated at the top of the page). 
-
+![](https://github.com/revaturelabs/screening-ui/blob/1807-images/SoftSkillsPage.PNG)
 5. Upon conclusion of the interview, the screener will be given a text summary of the candidates performance which they can copy/paste into other relevant documents. It seems that the desired structure for this output was supposed to contain the following. 
 * A pass fail for soft-skills, determined by the screener.
 * An overall score calculated from the weights assigned to each category.
 * A breakdown of the candidates score from each category.   
-
+![](https://github.com/revaturelabs/screening-ui/blob/1807-images/SummaryPage.PNG)
 Additionally it seemed at this stage originally a breakdown chart was desired, however this feature was deprecated in the upgrade from Angular 2 to Angular 6. The relevant features for this page are **final-report** and **pass-fail** in **components**, with the calculation of the final breakdown being done in *scoresToBucket.util** in **util**. Note: this final calculation should really be done on the server side and sent to the client, but scoresToBucket can still be referenced for the scoring algorithm itself. 
 
 **Settings UI:**
