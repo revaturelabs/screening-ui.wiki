@@ -13,8 +13,12 @@ We suggest keeping the simplicity of this arrangement to keep the job of refacto
 
 ## Package Dependencies
 Below is the current list of npm packages that should be installed before launching the app
-1.@ng-bootstrap/ng-bootstrap (npm install --save @ng-bootstrap/ng-bootstrap )
-2.ngx-pagination (npm install --save ngx-pagination)
-3.Some features rely on angular2-notifications however this module is not integrated with Angular 6. A possible 4.replacement may be angular-notifier https://www.npmjs.com/package/angular-notifier
-5.Jasmine (for writing tests)
-6.Karma (for running tests in various browser environments and getting diagnostic data)
+1.@ng-bootstrap/ng-bootstrap (npm install --save @ng-bootstrap/ng-bootstrap ).
+
+2.ngx-pagination (npm install --save ngx-pagination).
+
+3.Some features rely on angular2-notifications however this module is not integrated with Angular 6. A possible replacement may be angular-notifier https://www.npmjs.com/package/angular-notifier.
+
+5.Jasmine (for writing tests).
+
+6.Karma (for running tests in various browser environments and getting diagnostic data).
