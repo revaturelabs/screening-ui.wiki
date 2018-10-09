@@ -1,0 +1,2 @@
+Below are the charts that describe the entities used to interface with back end. The relationships illustrated here should be used even where the entities within the web-app may be slightly different, and should be refactored to fit the following ERD.
+![](https://www.lucidchart.com/publicSegments/view/c91cb49c-ec72-4ecb-9066-03dce2f95653/image.png)
