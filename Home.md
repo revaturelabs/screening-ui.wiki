@@ -12,7 +12,8 @@ Our primary goal on the UI team for the 1807 batch was to separate the candidate
 We suggest keeping the simplicity of this arrangement to keep the job of refactoring and improving straightforward for all future batches. 
 
 ## Package Dependencies
-Below is the current list of npm packages that should be installed before launching the app
+Below is the current list of npm packages that should be installed before launching the app.
+
 1.@ng-bootstrap/ng-bootstrap (npm install --save @ng-bootstrap/ng-bootstrap ).
 
 2.ngx-pagination (npm install --save ngx-pagination).
