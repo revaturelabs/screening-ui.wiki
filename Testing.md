@@ -10,6 +10,8 @@ All components and services should have a file that ends in ".spec.ts" (Ex. "app
   });
 });`
 
+[**Jasmine Tutorial**](https://jasmine.github.io/tutorials/your_first_suite)
+
 ## Karma
 Karma is a means of running all Jasmine tests through a console and displaying the results in a browser on an easily readable HTML page.
 
@@ -29,3 +31,5 @@ The following are things that you might need to look out for:
   * After running Karma, any pending (yellow) tests should be reviewed
 
 If testing is aborted due to an error and you're certain it's not due to any of your code changes, check your dependancies and make sure they're downloaded.
+
+[Jasmine & Karma Tutorial](https://codecraft.tv/courses/angular/unit-testing/jasmine-and-karma/)
