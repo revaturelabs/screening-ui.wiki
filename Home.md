@@ -23,3 +23,6 @@ Below is the current list of npm packages that should be installed before launch
 5.Jasmine (for writing tests).
 
 6.Karma (for running tests in various browser environments and getting diagnostic data).
+
+
+##[Proceed to Application Flow](https://github.com/revaturelabs/screening-ui/wiki/Application-Flow)
