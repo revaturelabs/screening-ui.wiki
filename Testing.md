@@ -34,7 +34,7 @@ If testing is aborted due to an error and you're certain it's not due to any of 
 
 [Jasmine & Karma Tutorial](https://codecraft.tv/courses/angular/unit-testing/jasmine-and-karma/)
 
-##Protractor
+## Protractor
 
 Protractor's official documentation can be found at: https://www.protractortest.org/#/
 
