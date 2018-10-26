@@ -28,11 +28,16 @@ The basic rule of thumb for the declarations, imports, and providers section for
     
 `Example:`
     `beforeEach(async(() => {`
+
         `TestBed.configureTestingModule({`
+
             `declarations: [SkillTypesComponent],`
-            `imports: [FormsModule, HttpClientTestingModule],`
-            `providers: [NgbTabset, HttpClient, HttpHandler, UrlService, BucketsService, SkillTypesService, NgbModal, AlertsService, SkillTypeBucketService, HttpTestingController]`
+
+            `imports: [FormsModule, RouterTestingModule],`
+
+            `providers: [HttpClient, HttpHandler, UrlService, BucketsService, SkillTypesService, AlertsService, SkillTypeBucketService]`
         `})`
+
             `.compileComponents();`
     `}));`
 
@@ -41,6 +46,7 @@ If you have omitted a service in the providers array you will normally receive a
 Example:
 
 `Error: StaticInjectorError[HttpClient]: `
+
       `StaticInjectorError[HttpClient]: `
         `NullInjectorError: No provider for HttpClient!`
         `at _NullInjector.get (vendor.js?v=mekBM8IVBK72-MIZOVSTJizGi_TD_xK3uhPOCRlEHwg:5665)`
