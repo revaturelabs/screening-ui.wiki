@@ -12,6 +12,41 @@ All components and services should have a file that ends in ".spec.ts" (Ex. "app
 
 [**Jasmine Tutorial**](https://jasmine.github.io/tutorials/your_first_suite)
 
+### Focusing Specs
+
+Focusing specs will make it so that they are the only specs that run. This is useful when writing new specs. You simply put an "f" in front of describe so that only that test will run when executing ng test.
+    
+Example:
+    fdescribe('focused describe', function(){
+    it('will run', function(){
+      expect(true).toBeTruthy();
+    });
+
+### Declarations, Imports, and Providers
+
+The basic rule of thumb for the declarations, imports, and providers section for configuring the testing module using TestBed is that components go in declarations, modules go in imports, and services go in providers.
+    
+Example:
+    beforeEach(async(() => {
+        TestBed.configureTestingModule({
+            declarations: [SkillTypesComponent],
+            imports: [FormsModule, HttpClientTestingModule],
+            providers: [NgbTabset, HttpClient, HttpHandler, UrlService, BucketsService, SkillTypesService, NgbModal, AlertsService, SkillTypeBucketService, HttpTestingController]
+        })
+            .compileComponents();
+    }));
+
+If you have omitted a service in the providers array you will normally receive an error when running ng test.
+    
+Example:
+
+
+The most likely fix for the above example is adding the UrlService to the providers array.
+
+### RouterTestingModule
+
+The RouterTestingModule sets up the router to be used for testing. If you have a test that is failing due to routing, you will want to ensure that this module is imported and listed in the imports array.
+
 ## Karma
 Karma is a means of running all Jasmine tests through a console and displaying the results in a browser on an easily readable HTML page.
 
