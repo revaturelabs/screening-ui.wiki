@@ -40,8 +40,12 @@ If you have omitted a service in the providers array you will normally receive a
     
 Example:
 
+Error: StaticInjectorError[HttpClient]: 
+* StaticInjectorError[HttpClient]:
+* NullInjectorError: No provider for HttpClient!
+* at _NullInjector.get (vendor.js?v=mekBM8IVBK72-MIZOVSTJizGi_TD_xK3uhPOCRlEHwg:5665)
 
-The most likely fix for the above example is adding the UrlService to the providers array.
+The most likely fix for the above example is adding HttpClient to the providers array.
 
 ### RouterTestingModule
 
