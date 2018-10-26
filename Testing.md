@@ -33,3 +33,44 @@ The following are things that you might need to look out for:
 If testing is aborted due to an error and you're certain it's not due to any of your code changes, check your dependancies and make sure they're downloaded.
 
 [Jasmine & Karma Tutorial](https://codecraft.tv/courses/angular/unit-testing/jasmine-and-karma/)
+
+#Protractor
+
+Protractor's official documentation can be found at: https://www.protractortest.org/#/
+
+It is highly suggested that anyone new to Protractor familiarize themselves with using locators at:
+    https://www.protractortest.org/#/locators
+
+Using #id's to identify elements on a page is much more resilent than using css whenever possible.
+Example:
+    element(by.id('tracks-tab')).click();
+    over 
+    element.all(by.css('li')).get(1).click();
+
+When using by.css run the risk that any change to the order of a collection of elements that display on the live page will break your test.
+
+For Protractor, the default timeout interval is 30 seconds.  If the combination of testing and wait times eclipses 30 seconds you will receive a timeout error. 
+
+To increase this default timeout interval you need to open the protractor.conf file located at:
+    screening-ui/e2e/protractor.conf
+    Change the assigned value for defaultTimeoutInterval.
+
+To insert time intervals between live events or actions during Protractor testing you can use:
+     browser.driver.sleep(5000); //Pauses browser for 5 seconds
+
+When a modal is visible in the browser you must use either use an #id to identify an html element, or chain element functions together.
+Example:
+    element(by.css('.modal')).element(by.tagName('input'));
+
+To write to an input field using Protractor you can use the sendKeys() method. 
+Ex:
+    element(by.id('title')).sendKeys('Track Naming Skills');
+
+To ensure that the code coverage file for SonarQube is made, simply run this command: 
+        ng test --code-coverage.
+    
+After running ng test --code-coverage you can view the coverage results using an index.html file located at:
+    screening-ui/coverage/index.html
+
+You can find the lcov.info file at:
+    screening-ui/coverage/lcov.info
