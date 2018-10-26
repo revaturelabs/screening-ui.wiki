@@ -26,15 +26,15 @@ Example:
 
 The basic rule of thumb for the declarations, imports, and providers section for configuring the testing module using TestBed is that components go in declarations, modules go in imports, and services go in providers.
     
-Example:
-    beforeEach(async(() => {
-        TestBed.configureTestingModule({
-            declarations: [SkillTypesComponent],
-            imports: [FormsModule, HttpClientTestingModule],
-            providers: [NgbTabset, HttpClient, HttpHandler, UrlService, BucketsService, SkillTypesService, NgbModal, AlertsService, SkillTypeBucketService, HttpTestingController]
-        })
-            .compileComponents();
-    }));
+`Example:`
+    `beforeEach(async(() => {`
+        `TestBed.configureTestingModule({`
+            `declarations: [SkillTypesComponent],`
+            `imports: [FormsModule, HttpClientTestingModule],`
+            `providers: [NgbTabset, HttpClient, HttpHandler, UrlService, BucketsService, SkillTypesService, NgbModal, AlertsService, SkillTypeBucketService, HttpTestingController]`
+        `})`
+            `.compileComponents();`
+    `}));`
 
 If you have omitted a service in the providers array you will normally receive an error when running ng test.
     
@@ -85,9 +85,9 @@ It is highly suggested that anyone new to Protractor familiarize themselves with
 Using #id's to identify elements on a page is much more resilient than using css whenever possible.
 
 Example:
-    element(by.id('tracks-tab')).click();
-    over 
-    element.all(by.css('li')).get(1).click();
+    `element(by.id('tracks-tab')).click();`
+    `over `
+    `element.all(by.css('li')).get(1).click();`
 
 When using by.css you run the risk that any change to the order of a collection of elements on a page will break your test.
 
@@ -100,21 +100,21 @@ To increase this default timeout interval you need to open the protractor.conf f
     Change the assigned value for defaultTimeoutInterval.
 
 To insert time intervals between live events or actions during Protractor testing you can use:
-     browser.driver.sleep(5000); //Pauses browser for 5 seconds
+     `browser.driver.sleep(5000); //Pauses browser for 5 seconds`
 
 ### Finding Sub-Elements of Modals
 
 When a modal is visible in the browser you must use either use an #id to identify an html element, or chain element functions together.
 
 Example:
-    element(by.css('.modal')).element(by.tagName('input'));
+    `element(by.css('.modal')).element(by.tagName('input'));`
 
 ### Writing to Input Fields
 
 To write to an input field using Protractor you can use the sendKeys() method. 
 
 Example:
-    element(by.id('title')).sendKeys('Track Naming Skills');
+    `element(by.id('title')).sendKeys('Track Naming Skills');`
 
 ### Code Coverage
 
