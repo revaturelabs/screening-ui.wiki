@@ -50,7 +50,7 @@ Example:
     over 
     element.all(by.css('li')).get(1).click();
 
-When using by.css run the risk that any change to the order of a collection of elements that display on the live page will break your test.
+When using by.css you run the risk that any change to the order of a collection of elements on a page will break your test.
 
 ### Default Timeout Interval
 
