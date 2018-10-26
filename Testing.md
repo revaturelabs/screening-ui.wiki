@@ -106,7 +106,7 @@ For Protractor, the default timeout interval is 30 seconds.  If the combination 
 
 To increase this default timeout interval you need to open the protractor.conf file located at:
     screening-ui/e2e/protractor.conf
-    Change the assigned value for defaultTimeoutInterval.
+    Change the assigned value for `defaultTimeoutInterval`.
 
 To insert time intervals between live events or actions during Protractor testing you can use:
      `browser.driver.sleep(5000); //Pauses browser for 5 seconds`
@@ -139,10 +139,10 @@ After running ng test --code-coverage you can view the coverage results in a bro
 ## Errors
 
 If you receive this error:
-     node_modules/rxjs/Observable.d.ts(1,15): error TS2307: Cannot find module 'rxjs-compat/Observable'.
+     `node_modules/rxjs/Observable.d.ts(1,15): error TS2307: Cannot find module 'rxjs-compat/Observable'.`
 
 Simply run this command while in the screening-ui folder:
-     npm install rxjs@6 rxjs-compat@6 --save
+     `npm install rxjs@6 rxjs-compat@6 --save`
 
 More information can be found about this error at:
      https://github.com/ReactiveX/rxjs/issues/3654
