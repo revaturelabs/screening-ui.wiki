@@ -30,7 +30,7 @@ The following are things that you might need to look out for:
 * Unused test clean-up
   * After running Karma, any pending (yellow) tests should be reviewed
 
-If testing is aborted due to an error and you're certain it's not due to any of your code changes, check your dependancies and make sure they're downloaded.
+If testing is aborted due to an error and you're certain it's not due to any of your code changes, check your dependencies and make sure they're downloaded.
 
 [Jasmine & Karma Tutorial](https://codecraft.tv/courses/angular/unit-testing/jasmine-and-karma/)
 
@@ -44,6 +44,7 @@ It is highly suggested that anyone new to Protractor familiarize themselves with
 ### By.id Versus By.css
 
 Using #id's to identify elements on a page is much more resilient than using css whenever possible.
+
 Example:
     element(by.id('tracks-tab')).click();
     over 
@@ -65,13 +66,15 @@ To insert time intervals between live events or actions during Protractor testin
 ### Finding Sub-Elements of Modals
 
 When a modal is visible in the browser you must use either use an #id to identify an html element, or chain element functions together.
+
 Example:
     element(by.css('.modal')).element(by.tagName('input'));
 
 ### Writing to Input Fields
 
 To write to an input field using Protractor you can use the sendKeys() method. 
-Ex:
+
+Example:
     element(by.id('title')).sendKeys('Track Naming Skills');
 
 ### Code Coverage
