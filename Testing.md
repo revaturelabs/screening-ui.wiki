@@ -76,11 +76,11 @@ Ex:
 
 ### Code Coverage
 
-To ensure that the code coverage file for SonarQube is made, simply run this command: 
+To create the code coverage file (lcov.info) needed by SonarQube, run this command: 
         ng test --code-coverage.
-    
-After running ng test --code-coverage you can view the coverage results using an index.html file located at:
-    screening-ui/coverage/index.html
 
 You can find the lcov.info file at:
     screening-ui/coverage/lcov.info
+    
+After running ng test --code-coverage you can view the coverage results in a browser by opening the index.html file located at:
+    screening-ui/coverage/index.html
