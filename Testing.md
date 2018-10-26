@@ -84,3 +84,11 @@ You can find the lcov.info file at:
     
 After running ng test --code-coverage you can view the coverage results in a browser by opening the index.html file located at:
     screening-ui/coverage/index.html
+
+## Errors
+
+If you recieve this error:
+        node_modules/rxjs/Observable.d.ts(1,15): error TS2307: Cannot find module 'rxjs-compat/Observable'.
+Simply run this command while in the screening-ui folder:
+        npm install rxjs@6 rxjs-compat@6 --save
+This will add any dependency you might need.
