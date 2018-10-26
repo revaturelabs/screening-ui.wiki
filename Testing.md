@@ -87,8 +87,11 @@ After running ng test --code-coverage you can view the coverage results in a bro
 
 ## Errors
 
-If you recieve this error:
-        node_modules/rxjs/Observable.d.ts(1,15): error TS2307: Cannot find module 'rxjs-compat/Observable'.
+If you receive this error:
+     node_modules/rxjs/Observable.d.ts(1,15): error TS2307: Cannot find module 'rxjs-compat/Observable'.
+
 Simply run this command while in the screening-ui folder:
-        npm install rxjs@6 rxjs-compat@6 --save
-This will add any dependency you might need.
+     npm install rxjs@6 rxjs-compat@6 --save
+
+More information can be found about this error at:
+     https://github.com/ReactiveX/rxjs/issues/3654
