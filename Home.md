@@ -26,3 +26,14 @@ Below is the current list of npm packages that should be installed before launch
 
 
 [Proceed to Application Flow](https://github.com/revaturelabs/screening-ui/wiki/Application-Flow)
+
+## Errors
+
+If you receive this error:
+     `node_modules/rxjs/Observable.d.ts(1,15): error TS2307: Cannot find module 'rxjs-compat/Observable'.`
+
+Simply run this command while in the screening-ui folder:
+     `npm install rxjs@6 rxjs-compat@6 --save`
+
+More information can be found about this error at:
+     https://github.com/ReactiveX/rxjs/issues/3654
