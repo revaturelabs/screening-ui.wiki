@@ -1,5 +1,5 @@
 # TESTING
-This page will comprise a very broad overview of testing with Jasmine and Karma with some minor, project-specific tips. The worst of these issues shouldn't be there as of my most recent additions, but if it is, I have detailed how to address it tothebest of my knowledge. God speed.
+This page will comprise an overview of testing with Jasmine, Karma, and Protractor as well as some project-specific tips. 
 
 ## Jasmine
 All components and services should have a file that ends in ".spec.ts" (Ex. "app.component.spec.ts"), this is the test file for its component. Each of these has imports to support the running of the tests, a describe function, and a series of it functions inside the describe with expectations. Describes have a string field that should be filled with the component's name and it string fields describe what is being tested. The two of these together should form a cogent English sentence. Expectations determine the terms of the it function, in other words how it succeeds or fails.
@@ -74,7 +74,7 @@ The most likely fix for the above example is adding HttpClient to the providers 
 
 ### RouterTestingModule
 
-The RouterTestingModule sets up the router to be used for testing. If you have a test that is failing due to routing, you will want to ensure that this module is imported and listed in the imports array.
+The RouterTestingModule sets up the router to be used for testing. If you have a test that is failing due to routing, you will want to ensure that this module is imported and listed in the imports array. This is not to say importing RouterTestingModule fixes all routing errors, however it seemed to fix a lot of them. More information can be found at https://angular.io/api/router/testing/RouterTestingModule#description
 
 ## Karma
 Karma is a means of running all Jasmine tests through a console and displaying the results in a browser on an easily readable HTML page.
@@ -143,10 +143,10 @@ Example:
 ### Code Coverage
 
 To create the code coverage file (lcov.info) needed by SonarQube, run this command: 
-        ng test --code-coverage.
+        `ng test --code-coverage`
 
 You can find the lcov.info file at:
     screening-ui/coverage/lcov.info
     
-After running ng test --code-coverage you can view the coverage results in a browser by opening the index.html file located at:
+After running `ng test --code-coverage` you can view the coverage results in a browser by opening the index.html file located at:
     screening-ui/coverage/index.html
