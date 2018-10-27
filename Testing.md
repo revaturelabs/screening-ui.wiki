@@ -22,6 +22,16 @@ Example:
       expect(true).toBeTruthy();
     });
 
+### Excluding Specs
+
+You can exclude specs so that they will not run when executing ng test. To do this you just add an "x" before describe.
+    
+Example:
+    xdescribe('focused describe', function(){
+    it('will run', function(){
+      expect(true).toBeTruthy();
+    });
+
 ### Declarations, Imports, and Providers
 
 The basic rule of thumb for the declarations, imports, and providers section for configuring the testing module using TestBed is that components go in declarations, modules go in imports, and services go in providers.
@@ -60,7 +70,7 @@ Example:
         `at _createClass (vendor.js?v=mekBM8IVBK72-MIZOVSTJizGi_TD_xK3uhPOCRlEHwg:15373)`
         `at _createProviderInstance (vendor.js?v=mekBM8IVBK72-MIZOVSTJizGi_TD_xK3uhPOCRlEHwg:15339)`
 
-The most likely fix for the above example is adding HttpClient to the providers array.
+The most likely fix for the above example is adding HttpClient to the providers array. You will also need to add an import statement for HttpClient.
 
 ### RouterTestingModule
 
@@ -111,8 +121,7 @@ When using by.css you run the risk that any change to the order of a collection 
 For Protractor, the default timeout interval is 30 seconds.  If the combination of testing and wait times eclipses 30 seconds you will receive a timeout error. 
 
 To increase this default timeout interval you need to open the protractor.conf file located at:
-    screening-ui/e2e/protractor.conf
-    Change the assigned value for `defaultTimeoutInterval`.
+    screening-ui/e2e/protractor.conf -> change the assigned value for `defaultTimeoutInterval`
 
 To insert time intervals between live events or actions during Protractor testing you can use:
      `browser.driver.sleep(5000); //Pauses browser for 5 seconds`
@@ -141,14 +150,3 @@ You can find the lcov.info file at:
     
 After running ng test --code-coverage you can view the coverage results in a browser by opening the index.html file located at:
     screening-ui/coverage/index.html
-
-## Errors
-
-If you receive this error:
-     `node_modules/rxjs/Observable.d.ts(1,15): error TS2307: Cannot find module 'rxjs-compat/Observable'.`
-
-Simply run this command while in the screening-ui folder:
-     `npm install rxjs@6 rxjs-compat@6 --save`
-
-More information can be found about this error at:
-     https://github.com/ReactiveX/rxjs/issues/3654
