@@ -36,17 +36,13 @@ Users now have the ability to edit Tracks. When a user goes to edit a track, a m
 
 Users can put a percentage on the categories for the candidate they’ve screened. The percentage indicates the weight of the topic the candidate was asked. The percentages must add up to be 100%. If the percentage is not 100%, a message will pop up prompting the user to make it so. The User will not be able to submit the percentage if the percentage is not 100%. Additionally, the input for the percentages are set to be within 0 and 100. If the user attempts to put a percentage less than 0, it will automatically be put to 0, if the percentage is put above 100, it will be put to 100. 
 
-Upon hitting the ‘x’ next to the category, users can remove a category. The removed category will return to the pool of ‘All Categories’. Lastly, User can delete a track by hitting the trash-can icon 
-
-
-
-------------------------------------------------------------------------
-
-(Please someone check the following lines at the bottom)
+Upon hitting the ‘x’ next to the category, users can remove a category. The removed category will return to the pool of ‘All Categories’. Lastly, User can delete a track by hitting the trash-can icon.
 
 
 As was said previously, this app is only currently supporting admin functionality. In the full application with both screeners and administrators, a basic screener should not have access to this page. To dig into the structure of how user roles are currently handled and (partially) implemented, refer to **app.routes** in root and **userRoles** in **entities** as these seem to be the only relevant files. 
+
 Currently the available tabs on this page are **Categories**, **Tracks**, and **Candidates**. The admin can add to any of these three groups, as well as add questions (accessed by clicking on a particular category). Additionally an admin can specify which questions, categories, and tracks are currently active in the screening bank. The base page that holds these three tabs is **screening-config** in components, with the tabs themselves getting functionality injected from the **skillType-Buckets**, **skill-types**, and **candidate** components respectively. It is these components that handle the populating of each table, and modification of any data.
+
 To understand what specifically can be modified for each entity it should be enough to run the web-app, experiment with the current interface, and specify what functionality should be retained. This feature should probably be redone almost entirely for any of the tabs, as the current logic for some of the data modification features was producing a lot bugs and could likely be simplified.
 
 For more details take a look at [Entities](https://github.com/revaturelabs/screening-ui/wiki/Entities) to see what objects we use to obtain this functionality.
